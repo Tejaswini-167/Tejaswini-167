@@ -1,69 +1,174 @@
 
-# Hi, I'm Tejaswini Peddireddy 👋
+<div align="center">
 
-<p align="center">
-  <strong>AI & Machine Learning Student</strong> · Python · Applied AI · Backend Development
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=210&section=header&text=Tejaswini%20Peddireddy&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20Machine%20Learning%20Student&descSize=18&descAlignY=58" width="100%" />
+
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+with+Python+%26+AI;Exploring+Machine+Learning+%26+NLP;Turning+Ideas+into+Practical+Projects;Always+Learning.+Always+Building." alt="Typing SVG" />
+</a>
+
+<p>
+  <a href="https://www.linkedin.com/in/tejaswini-peddireddy-4250bb295/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:tejaswinipeddireddy16@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/Tejaswini-167">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/tejaswini-peddireddy-4250bb295/">LinkedIn</a>
-  ·
-  <a href="mailto:tejaswinipeddireddy16@gmail.com">Email</a>
-  ·
-  <a href="https://github.com/Tejaswini-167">GitHub</a>
-</p>
+</div>
 
 ---
 
-## About Me
+## 👩‍💻 About Me
 
-I'm a final-year AI & Machine Learning student interested in building practical software that brings together **machine learning, data and application development**.
+Hey! I'm **Tejaswini**, a final-year Artificial Intelligence and Machine Learning student who enjoys building practical applications with technology.
 
-- I enjoy working with Python, machine learning, computer vision and natural language processing.
-- I'm building my skills in backend development, APIs, databases and SQL.
-- I like understanding how systems work end to end—not just getting the code to run.
+- 🤖 Interested in Artificial Intelligence, Machine Learning, NLP and Computer Vision.
+- 💻 Working with Python, backend development, APIs and databases.
+- 🌱 Exploring how AI models can be integrated into real-world applications.
+- 🧩 I enjoy solving problems, experimenting with ideas and learning by building.
 
-## Featured Projects
+---
 
-### [SupplyChain Sentinel](https://github.com/Tejaswini-167/supplychain-sentinel)
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=python,html,css,js,mysql" />
+
+### AI / Machine Learning
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+
+### Backend & Databases
+<img src="https://skillicons.dev/icons?i=fastapi,flask,postgres" />
+
+### Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,vscode,googlecolab" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📦 SupplyChain Sentinel
+
 **Python · FastAPI · PostgreSQL**
 
-An ongoing full-stack supply-chain management and analytics project. The current MVP focuses on backend APIs and core workflows for suppliers, products, inventory and orders, with stock validation and database-backed operations.
+An ongoing full-stack supply-chain management and analytics project.
 
-### [CIVIC VOICE — Multi-Channel Citizen Feedback Analysis](https://github.com/CivicVoice-AI/AI-Assistant-for-Multi-Channel-Citizen-Feedback-Analysis)
+- REST API development
+- Supplier and product management
+- Inventory and order workflows
+- Stock validation and database operations
+
+[View Repository →](https://github.com/Tejaswini-167/supplychain-sentinel)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏛️ CIVIC VOICE
+
 **Python · NLP · Transformers · XLM-RoBERTa**
 
-A citizen-feedback analysis project that brings together feedback from multiple channels and applies transformer-based sentiment analysis to help organize and understand public feedback.
+A multi-channel citizen feedback analysis project using transformer-based sentiment analysis.
 
-### [AI Precision Spraying Drone](https://github.com/Tejaswini-167/AI_Precision_Spraying_Drone)
+- Feedback from multiple channels
+- Text preprocessing and analysis
+- Multilingual sentiment classification
+- AI-assisted feedback insights
+
+[View Repository →](https://github.com/CivicVoice-AI/AI-Assistant-for-Multi-Channel-Citizen-Feedback-Analysis)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚁 AI Precision Spraying Drone
+
 **Python · YOLOv8 · OpenCV · Flask**
 
-A CHIP TO CROP hackathon prototype exploring crop-disease detection using computer vision. The repository includes YOLOv8 model weights, webcam inference scripts and a Flask monitoring prototype.
+A hackathon prototype exploring AI-based crop disease detection for precision agriculture.
+
+- YOLOv8 object detection
+- Live webcam inference
+- Flask monitoring prototype
+- Target-detection-based spray simulation
+
+[View Repository →](https://github.com/Tejaswini-167/AI_Precision_Spraying_Drone)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧘 KINOS Project
+
+**HTML · CSS · JavaScript · AngularJS**
+
+A web-based physiotherapy and rehabilitation service prototype.
+
+- Service and plan presentation
+- Appointment booking interface
+- Admin dashboard prototype
+- Browser-based booking storage
+
+[View Repository →](https://github.com/Tejaswini-167/KINOS-Project)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Tech & Tools
+## 📚 Learning & Practice
 
-| Area | Technologies |
+I also maintain repositories for coursework, hands-on experiments and problem-solving.
+
+| Repository | Topics |
 |---|---|
-| **Programming** | Python, SQL, HTML, CSS, JavaScript |
-| **AI / Machine Learning** | Scikit-learn, PyTorch, TensorFlow, NLP, Computer Vision, Transformers |
-| **Backend & Databases** | FastAPI, Flask, PostgreSQL, MySQL |
-| **Libraries & Tools** | NumPy, Pandas, OpenCV, Git, GitHub, VS Code, Google Colab |
-
-## Learning & Practice
-
-I also use GitHub to document coursework, experiment with concepts and practise problem-solving:
-
-- [Natural Language Processing Labs](https://github.com/Tejaswini-167/Natural_Language_Processing) — semester lab experiments covering preprocessing, embeddings, sentiment analysis, POS tagging, HMMs and transformers.
-- [Reinforcement Learning Labs](https://github.com/Tejaswini-167/Reinforcement_Learning) — practical experiments with FrozenLake, CartPole, Value Iteration, TD Prediction and SARSA.
-- [Python LeetCode Solutions](https://github.com/Tejaswini-167/leetcode-solutions-Python) — Python solutions for algorithm and data-structure problems.
+| [Natural Language Processing](https://github.com/Tejaswini-167/Natural_Language_Processing) | Text processing, embeddings, sentiment analysis, POS tagging, HMMs and transformers |
+| [Reinforcement Learning](https://github.com/Tejaswini-167/Reinforcement_Learning) | FrozenLake, CartPole, Value Iteration, TD Prediction and SARSA |
+| [LeetCode Solutions](https://github.com/Tejaswini-167/leetcode-solutions-Python) | Python programming, algorithms and data structures |
 
 ---
 
-## Let's Connect
+## 🎯 Currently Exploring
 
-I'm always interested in learning from others, discussing ideas and connecting with people working across software development and AI.
+- Backend development with FastAPI
+- Advanced SQL and database design
+- Machine Learning and Deep Learning
+- NLP, Transformers and Generative AI
+- Building complete applications around AI models
 
-- **LinkedIn:** [Tejaswini Peddireddy](https://www.linkedin.com/in/tejaswini-peddireddy-4250bb295/)
-- **Email:** [tejaswinipeddireddy16@gmail.com](mailto:tejaswinipeddireddy16@gmail.com)
+---
+
+## 🤝 Let's Connect
+
+I'm always happy to connect with developers, AI enthusiasts and people who enjoy learning and building things.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/tejaswini-peddireddy-4250bb295/">
+  <img src="https://img.shields.io/badge/LinkedIn-Tejaswini_Peddireddy-0A66C2?style=flat-square&logo=linkedin" />
+</a>
+
+<a href="mailto:tejaswinipeddireddy16@gmail.com">
+  <img src="https://img.shields.io/badge/Email-tejaswinipeddireddy16%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**Thanks for stopping by! 💙**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer" width="100%" />
+
+</div>
