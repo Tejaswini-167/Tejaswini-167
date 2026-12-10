@@ -1,21 +1,22 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Tejaswini%20Peddireddy&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20Machine%20Learning%20%7C%20Python%20%7C%20Building%20with%20Purpose&descSize=15&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=210&section=header&text=Tejaswini%20Peddireddy&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36" width="100%" alt="Tejaswini Peddireddy animated banner" />
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Turning+ideas+into+working+projects;Exploring+AI%2C+ML+and+backend+development;Learning+by+building%2C+one+project+at+a+time" alt="Typing SVG" />
-</a>
+<h2>Tejaswini Peddireddy</h2>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Enthusiast;Building+with+Python+%26+AI;Exploring+Deep+Learning+%26+Computer+Vision;Always+Learning.+Always+Building." alt="Animated introduction" />
 
 <p>
-  <a href="https://www.linkedin.com/in/tejaswini-peddireddy-4250bb295/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:tejaswinipeddireddy16@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Tejaswini-167"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/tejaswini-peddireddy-4250bb295/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:tejaswinipeddireddy16@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/Tejaswini-167"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 </div>
 
 ---
+
 
 ## ✨ What I'm Building
 
