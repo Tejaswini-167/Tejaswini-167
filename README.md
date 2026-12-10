@@ -3,7 +3,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=210&section=header&text=Tejaswini%20Peddireddy&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36" width="100%" alt="Tejaswini Peddireddy animated banner" />
 
-<h2>Tejaswini Peddireddy</h2>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Enthusiast;Building+with+Python+%26+AI;Exploring+Deep+Learning+%26+Computer+Vision;Always+Learning.+Always+Building." alt="Animated introduction" />
 
